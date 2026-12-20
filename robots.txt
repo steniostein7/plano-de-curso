@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://planos.professormg.com.br/sitemap.xml
